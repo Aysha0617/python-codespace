@@ -1,4 +1,4 @@
-
+                     
 
 class TrainBooking:
     def __init__(self, source, destination, available_seats, berth_types, time_slots):
