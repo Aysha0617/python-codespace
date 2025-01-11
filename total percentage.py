@@ -1,0 +1,18 @@
+ student={"name":"class":"marks":{'math':0,'science':0,'english':0}}
+student['name']=input('enter the student\'s name:')
+student['class']=input('enter the student\'s class')
+student['marks']['math']=float(input('enter the student\'s math marks:'))
+student['marks']['science']=float(input('enter the student\'s science marks:'))
+student['marks']['english']=float(input('enter the student\'s english marks:'))
+total marks=sum(student['marks'].values())
+percentage=total_marks/300*100
+percentage=round(percentage,z)
+print("\n\n****STUDENT MARKSHEET****")
+print('name of the student:',student['name'])
+print('class of the student:'.student['class'])
+print('math marks:',student['marks']['math'])
+print('scince marks:',student['marks']['science'])
+print('english marks:',student['marks']['english'])
+print('total marks:',total_marks)
+print("percentage:",percentage)
+print("****")
