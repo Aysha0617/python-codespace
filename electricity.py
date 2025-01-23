@@ -27,5 +27,4 @@ elif connection_type==3:
 else:
         print("Invalid choice:please restart the program")
         bill=None
-if bill is not equal  None:
         print(f"the electricity bill for {units}unit is: rupees{bill:.2f}")
